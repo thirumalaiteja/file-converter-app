@@ -78,7 +78,6 @@ if uploaded_file is not None:
 
                     st.success("Conversion complete!")
 
-                    # Optional preview for common output types
                     if not is_zip and target_ext in ["png", "jpg", "jpeg", "webp", "bmp", "gif"]:
                         st.image(file_bytes, caption=download_name, use_container_width=True)
                     elif not is_zip and target_ext == "txt":
